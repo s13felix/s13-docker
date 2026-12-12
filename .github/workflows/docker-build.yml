@@ -10,7 +10,7 @@ on:
 
 jobs:
   build:
-    name: Build and push S13 image
+    name: Build, push, and smoke-test S13 image
     runs-on: ubuntu-24.04
     permissions:
       contents: read
