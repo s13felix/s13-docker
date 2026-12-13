@@ -15,7 +15,7 @@ jobs:
     permissions:
       contents: read
     env:
-      IMAGE_NAME: s7felix/s13-training-camps
+      IMAGE_NAME: devopseasylearning/s13-training-camps
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
